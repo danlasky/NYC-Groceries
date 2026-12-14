@@ -1,0 +1,3 @@
+site_id,name,borough,sq_ft,circle_pop,circle_high_need_pop,circle_households,circle_noveh_hh,circle_snap_hh,walk_pop,walk_high_need_pop,walk_households,walk_noveh_hh,walk_snap_hh,walk_area_sqmi,walk_pct_snap_hh,walk_pct_noveh_hh,rank_vs_borough_candidates,n_sites_compared
+CITY_MN,La Marqueta,Manhattan,9000,68103,48176,29255,23762,9745,48263,35935,20630,16829,7056,0.5,34.2,81.6,3,5
+CITY_BX,The Peninsula,Bronx,15000,20846,20567,7688,5690,3878,10447,10447,3798,2747,1936,0.45,51,72.3,5,6

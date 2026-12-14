@@ -1,0 +1,10 @@
+test,n_tracts,rho,p_value,ci_low,ci_high,p_display
+Hardship score vs food insecurity,2208,0.805,0,NA,NA,< 0.001
+Share > 1/2 mi from supermarket vs food insecurity,2208,-0.169,1.55e-15,-0.204,-0.135,< 0.001
+"Same, tracts with any residents > 1/2 mi",308,-0.148,0.00934,NA,NA,0.009
+Food insecurity differs across distance groups (Kruskal-Wallis),2208,NA,1.63e-12,NA,NA,< 0.001
+"Share > 1/2 mi vs food insecurity, holding hardship constant",2208,-0.062,NA,-0.105,-0.018,NA
+"Hardship score vs food insecurity, holding distance constant",2208,0.799,NA,0.781,0.816,NA
+"Share > 1/2 mi vs food insecurity, High need tracts only",736,-0.134,2.8e-4,NA,NA,< 0.001
+"Share > 1/2 mi vs food insecurity, Low need tracts only",736,0.101,0.006,NA,NA,0.006
+"Share > 1/2 mi vs food insecurity, Medium need tracts only",736,-0.191,1.66e-7,NA,NA,< 0.001

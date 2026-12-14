@@ -1,0 +1,26 @@
+BoroName,rank,main_3_indicators,plus_no_vehicle,under_50k_not_pov,no_rent_burden,snap_poverty_heavy,food_insecurity_only
+Bronx,1,Concourse-Concourse Village,Concourse-Concourse Village,Concourse-Concourse Village,Concourse-Concourse Village,Concourse-Concourse Village,Soundview-Bruckner-Bronx River
+Bronx,2,Soundview-Bruckner-Bronx River,Soundview-Bruckner-Bronx River,Soundview-Bruckner-Bronx River,Soundview-Bruckner-Bronx River,Soundview-Bruckner-Bronx River,Concourse-Concourse Village
+Bronx,3,Mott Haven-Port Morris,Mott Haven-Port Morris,Mott Haven-Port Morris,Mott Haven-Port Morris,Mott Haven-Port Morris,Mott Haven-Port Morris
+Bronx,4,University Heights (South)-Morris Heights,University Heights (South)-Morris Heights,University Heights (South)-Morris Heights,University Heights (South)-Morris Heights,University Heights (South)-Morris Heights,University Heights (South)-Morris Heights
+Bronx,5,Mount Eden-Claremont (West),Mount Eden-Claremont (West),Mount Eden-Claremont (West),Mount Eden-Claremont (West),Mount Eden-Claremont (West),Williamsbridge-Olinville
+Brooklyn,1,Borough Park,Borough Park,Borough Park,Borough Park,Borough Park,Borough Park
+Brooklyn,2,Brownsville,Brownsville,Brownsville,Bedford-Stuyvesant (East),Brownsville,Brownsville
+Brooklyn,3,South Williamsburg,Bedford-Stuyvesant (East),South Williamsburg,Brownsville,South Williamsburg,South Williamsburg
+Brooklyn,4,Bushwick (East),South Williamsburg,Bensonhurst,Bedford-Stuyvesant (West),Bedford-Stuyvesant (East),East New York-New Lots
+Brooklyn,5,Bensonhurst,Bushwick (East),Coney Island-Sea Gate,Bensonhurst,Bensonhurst,East New York-City Line
+Manhattan,1,Washington Heights (South),Harlem (North),Washington Heights (South),Washington Heights (South),Washington Heights (South),East Harlem (North)
+Manhattan,2,East Harlem (North),Washington Heights (South),East Harlem (North),Harlem (North),East Harlem (North),Harlem (North)
+Manhattan,3,Harlem (North),East Harlem (North),Harlem (North),East Harlem (North),Harlem (North),Washington Heights (South)
+Manhattan,4,East Harlem (South),East Harlem (South),East Harlem (South),East Harlem (South),East Harlem (South),East Harlem (South)
+Manhattan,5,Chinatown-Two Bridges,Washington Heights (North),Chinatown-Two Bridges,Hamilton Heights-Sugar Hill,Chinatown-Two Bridges,Chinatown-Two Bridges
+Queens,1,Far Rockaway-Bayswater,Corona,Far Rockaway-Bayswater,Corona,Far Rockaway-Bayswater,Corona
+Queens,2,Corona,Flushing-Willets Point,Flushing-Willets Point,Far Rockaway-Bayswater,Corona,Jamaica
+Queens,3,Flushing-Willets Point,Elmhurst,Corona,Flushing-Willets Point,Flushing-Willets Point,Far Rockaway-Bayswater
+Queens,4,South Ozone Park,Jamaica,Jamaica,North Corona,Rockaway Beach-Arverne-Edgemere,Flushing-Willets Point
+Queens,5,Rockaway Beach-Arverne-Edgemere,Far Rockaway-Bayswater,Elmhurst,Jamaica,Elmhurst,North Corona
+Staten Island,1,Mariner's Harbor-Arlington-Graniteville,Tompkinsville-Stapleton-Clifton-Fox Hills,Tompkinsville-Stapleton-Clifton-Fox Hills,St. George-New Brighton,St. George-New Brighton,Tompkinsville-Stapleton-Clifton-Fox Hills
+Staten Island,2,Tompkinsville-Stapleton-Clifton-Fox Hills,St. George-New Brighton,St. George-New Brighton,Tompkinsville-Stapleton-Clifton-Fox Hills,Tompkinsville-Stapleton-Clifton-Fox Hills,St. George-New Brighton
+Staten Island,3,St. George-New Brighton,Port Richmond,Port Richmond,Mariner's Harbor-Arlington-Graniteville,Mariner's Harbor-Arlington-Graniteville,Port Richmond
+Staten Island,4,Port Richmond,Mariner's Harbor-Arlington-Graniteville,New Dorp-Midland Beach,Port Richmond,Port Richmond,Mariner's Harbor-Arlington-Graniteville
+Staten Island,5,Grasmere-Arrochar-South Beach-Dongan Hills,Rosebank-Shore Acres-Park Hill,Grasmere-Arrochar-South Beach-Dongan Hills,Rosebank-Shore Acres-Park Hill,Grasmere-Arrochar-South Beach-Dongan Hills,Rosebank-Shore Acres-Park Hill

@@ -1,0 +1,25 @@
+cand_id,BoroName,NTAName,address,site_type,nearest_super_ft,nearest_super_name,supermarkets,super_sqft,small_food_stores,demand_m,supermarket_on_site,supply_low_m,supply_mid_m,supply_high_m,leakage_mid_m,new_store_sales_m,capture_share_pct
+BX_1,Bronx,Concourse-Concourse Village,261 EAST 167 STREET,"Private or other owner, retail space",145,KEY FOOD,9,141000,98,56,TRUE,70.5,104.3,143.8,-48.3,11.1,19.8
+BX_2,Bronx,University Heights (South)-Morris Heights,1975 JEROME AVENUE,"Private or other owner, retail space",487,JEROME SUPER DISCOUNT,4,39500,64,47.4,FALSE,19.8,29.2,40.3,18.2,11.1,23.4
+BX_3,Bronx,Soundview-Bruckner-Bronx River,1221 WESTCHESTER AVENUE,"Private or other owner, retail space",195,FINE FARE SUPERMARKET,2,20000,56,33.3,FALSE,10,14.8,20.4,18.5,11.1,33.3
+BX_4,Bronx,Mott Haven-Port Morris,536 BERGEN AVENUE,"Private or other owner, retail space",251,SUPERFRESH,5,52000,64,31.8,FALSE,26,38.5,53,-6.7,11.1,34.9
+BX_5,Bronx,Concourse-Concourse Village,GATEWAY CENTER BLVD,"City-owned, vacant land",1941,KEY FOOD,1,10000,6,5.9,FALSE,5,7.4,10.2,-1.5,11.1,188.1
+BK_1,Brooklyn,South Williamsburg,UNION AVENUE,"Private or other owner, retail space",359,FOOD KICK,2,64000,48,46.9,FALSE,32,47.4,65.3,-0.5,11.1,23.7
+BK_2,Brooklyn,Borough Park,4825 13 AVENUE,"Private or other owner, retail space",911,YIDELS USA,4,35200,63,41.5,FALSE,17.6,26,35.9,15.5,11.1,26.7
+BK_3,Brooklyn,Brownsville,LIVONIA AVENUE,"City-owned, vacant land",1527,SHOP FAIR,2,18000,24,31.3,FALSE,9,13.3,18.4,18,11.1,35.5
+BK_4,Brooklyn,Brownsville,81 EAST 98 STREET,"Private or other owner, retail space",641,C TOWN 207,4,45000,43,45.6,FALSE,22.5,33.3,45.9,12.3,11.1,24.3
+BK_5,Brooklyn,Bensonhurst,2075 86 STREET,"Private or other owner, retail space",696,20TH AVE SUPERMARKET,3,22500,58,40.8,FALSE,11.2,16.6,23,24.2,11.1,27.2
+MN_1,Manhattan,East Harlem (North),205 EAST 110TH STREET,"Private or other owner, retail space",420,SHOP FAIR SUPERMARKET,6,142000,88,82.3,FALSE,71,105.1,144.8,-22.8,11.1,13.5
+MN_2,Manhattan,Washington Heights (South),550 WEST 170 STREET,"City-owned, vacant land",682,KEY FOOD,6,64500,54,53.5,FALSE,32.2,47.7,65.8,5.8,11.1,20.7
+MN_3,Manhattan,Harlem (North),24 WEST 135 STREET,"Private or other owner, retail space",103,FINE FARE SUPERMARKET,4,69000,35,70.7,TRUE,34.5,51.1,70.4,19.6,11.1,15.7
+MN_4,Manhattan,Chinatown-Two Bridges,39 ELDRIDGE STREET,"Private or other owner, retail space",706,CHINATOWN SUPERMARKET OF MANHATTAN,13,181000,102,97.3,FALSE,90.5,133.9,184.6,-36.6,11.1,11.4
+QN_1,Queens,Flushing-Willets Point,41-62 BOWNE STREET,"Private or other owner, retail space",1305,H MART,6,106500,31,58,FALSE,53.2,78.8,108.6,-20.8,11.1,19.1
+QN_2,Queens,Corona,99-32 CORONA AVENUE,"Private or other owner, retail space",28,IDEAL FOOD BASKET,6,52500,57,42.8,TRUE,26.2,38.9,53.5,3.9,11.1,25.9
+QN_3,Queens,Far Rockaway-Bayswater,514 BEACH 20 STREET,"Private or other owner, retail space",355,KEY FOOD 1288,2,38000,21,24.3,FALSE,19,28.1,38.8,-3.8,11.1,45.7
+QN_4,Queens,South Ozone Park,113-18 LIBERTY AVENUE,"Private or other owner, retail space",867,SHOP FAIR SUPERMARKET,5,57000,41,27.4,FALSE,28.5,42.2,58.1,-14.8,11.1,40.5
+QN_5,Queens,Rockaway Beach-Arverne-Edgemere,62-02 BEACH 63 STREET,"City-owned, vacant land",995,20/20 SUPERMARKET,2,20000,2,12,FALSE,10,14.8,20.4,-2.8,11.1,92.5
+SI_1,Staten Island,Mariner's Harbor-Arlington-Graniteville,229 HARBOR ROAD,"Private or other owner, retail space",2134,MECCA MARKET,0,0,8,10.3,FALSE,0,0,0,10.3,11.1,107.8
+SI_2,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,101 WATER STREET,"Private or other owner, retail space",1634,WESTERN BEEF 68,1,35000,24,12.6,FALSE,17.5,25.9,35.7,-13.3,11.1,88.1
+SI_3,Staten Island,St. George-New Brighton,RICHMOND TERRACE,"City-owned, vacant land",3264,KEY FOOD 1734,0,0,7,11.1,FALSE,0,0,0,11.1,11.1,100
+SI_4,Staten Island,Port Richmond,251 PORT RICHMOND AVENUE,"Private or other owner, retail space",624,KEY FOOD FRESH,1,9500,33,14.3,FALSE,4.8,7,9.7,7.3,11.1,77.6
+SI_5,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,2270 CLOVE ROAD,"Private or other owner, retail space",257,MET FOODS,2,17500,8,8.6,FALSE,8.8,12.9,17.9,-4.3,11.1,129.1

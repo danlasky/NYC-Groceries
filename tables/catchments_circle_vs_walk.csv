@@ -1,0 +1,25 @@
+cand_id,BoroName,NTAName,address,site_type,circle_pop,circle_high_need_pop,walk_res_units,walk_pop,walk_high_need_pop,walk_households,walk_noveh_hh,walk_snap_hh,walk_area_sqmi,walk_area_pct_of_circle,walk_pop_pct_of_circle,walk_pct_snap_hh,walk_pct_noveh_hh,walk_rank
+BX_1,Bronx,Concourse-Concourse Village,261 EAST 167 STREET,"Private or other owner, retail space",85700,85700,19722,52778,52778,19310,14773,10225,0.5,64,62,53,76.5,1
+BX_2,Bronx,University Heights (South)-Morris Heights,1975 JEROME AVENUE,"Private or other owner, retail space",76480,72525,17944,40691,39036,15532,12350,8055,0.41,52,53,51.9,79.5,2
+BX_3,Bronx,Soundview-Bruckner-Bronx River,1221 WESTCHESTER AVENUE,"Private or other owner, retail space",50849,49691,10070,28910,28910,10122,6861,4087,0.46,58,57,40.4,67.8,3
+BX_4,Bronx,Mott Haven-Port Morris,536 BERGEN AVENUE,"Private or other owner, retail space",49560,49142,12807,27544,27544,11303,9157,6527,0.5,64,56,57.7,81,4
+BX_5,Bronx,Concourse-Concourse Village,GATEWAY CENTER BLVD,"City-owned, vacant land",38142,26725,2516,4074,4074,1652,1241,590,0.26,33,11,35.7,75.1,5
+BK_1,Brooklyn,South Williamsburg,UNION AVENUE,"Private or other owner, retail space",64029,59008,11892,41143,40017,10938,6800,4825,0.52,66,64,44.1,62.2,1
+BK_2,Brooklyn,Borough Park,4825 13 AVENUE,"Private or other owner, retail space",57818,55551,10950,37443,36558,8886,4934,3819,0.5,64,65,43,55.5,2
+BK_4,Brooklyn,Brownsville,81 EAST 98 STREET,"Private or other owner, retail space",48849,39579,12909,33040,28739,12813,9227,4849,0.54,69,68,37.8,72,3
+BK_3,Brooklyn,Brownsville,LIVONIA AVENUE,"City-owned, vacant land",42757,40239,10765,25052,24141,10256,7631,4951,0.46,58,59,48.3,74.4,4
+BK_5,Brooklyn,Bensonhurst,2075 86 STREET,"Private or other owner, retail space",44740,31087,10458,27623,21339,9763,5174,2979,0.47,60,62,30.5,53,5
+MN_1,Manhattan,East Harlem (North),205 EAST 110TH STREET,"Private or other owner, retail space",72648,61551,22683,48695,42597,20869,17589,7258,0.48,61,67,34.8,84.3,1
+MN_2,Manhattan,Washington Heights (South),550 WEST 170 STREET,"City-owned, vacant land",57969,48645,15112,41401,37026,14757,12875,5052,0.41,52,71,34.2,87.2,2
+MN_4,Manhattan,Chinatown-Two Bridges,39 ELDRIDGE STREET,"Private or other owner, retail space",65979,31575,23172,45462,23434,22239,18366,7044,0.52,66,69,31.7,82.6,3
+MN_3,Manhattan,Harlem (North),24 WEST 135 STREET,"Private or other owner, retail space",59105,37336,18718,35412,18488,17161,13096,4116,0.41,53,60,24,76.3,4
+QN_2,Queens,Corona,99-32 CORONA AVENUE,"Private or other owner, retail space",56112,33775,9438,33513,24838,9572,5262,3417,0.51,65,60,35.7,55,1
+QN_1,Queens,Flushing-Willets Point,41-62 BOWNE STREET,"Private or other owner, retail space",62599,41921,16926,37594,23996,15728,9444,3043,0.42,54,60,19.3,60,2
+QN_3,Queens,Far Rockaway-Bayswater,514 BEACH 20 STREET,"Private or other owner, retail space",36141,30958,6481,18772,14748,5803,2618,1917,0.38,49,52,33,45.1,3
+QN_4,Queens,South Ozone Park,113-18 LIBERTY AVENUE,"Private or other owner, retail space",34878,21060,5352,19513,13183,5683,1753,1306,0.44,56,56,23,30.8,4
+QN_5,Queens,Rockaway Beach-Arverne-Edgemere,62-02 BEACH 63 STREET,"City-owned, vacant land",20262,17636,2557,7845,7089,2493,548,495,0.35,45,39,19.9,22,5
+SI_1,Staten Island,Mariner's Harbor-Arlington-Graniteville,229 HARBOR ROAD,"Private or other owner, retail space",14031,11943,2437,8358,8169,2642,983,849,0.34,43,60,32.1,37.2,1
+SI_2,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,101 WATER STREET,"Private or other owner, retail space",12659,10832,2962,8259,7484,2585,1038,704,0.36,46,65,27.2,40.2,2
+SI_4,Staten Island,Port Richmond,251 PORT RICHMOND AVENUE,"Private or other owner, retail space",13731,6784,3101,9259,5263,2768,924,546,0.46,59,67,19.7,33.4,3
+SI_3,Staten Island,St. George-New Brighton,RICHMOND TERRACE,"City-owned, vacant land",9716,8535,2826,6222,5262,2363,981,715,0.27,34,64,30.3,41.5,4
+SI_5,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,2270 CLOVE ROAD,"Private or other owner, retail space",9805,3227,1834,4907,2734,1738,358,287,0.44,56,50,16.5,20.6,5

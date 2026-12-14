@@ -1,0 +1,216 @@
+BoroName,NTAName,tracts,population,median_hh_income_est,pct_snap,pct_poverty,pct_rent_burdened,food_insecure_pct,income_top_coded,exclude_flag
+Bronx,Hutchinson Metro Center,1,374,NA,NA,79.3,NA,68,NA,TRUE
+Bronx,Claremont Village-Claremont (East),6,24213,32400,60.9,47.6,55.4,57.8,FALSE,FALSE
+Bronx,Rikers Island,1,2950,NA,NA,NA,NA,57.7,NA,TRUE
+Bronx,West Farms,5,18442,31400,62.3,43.3,59.8,53.5,FALSE,FALSE
+Bronx,Mott Haven-Port Morris,14,56600,28500,53.6,42.1,61.3,51.6,FALSE,FALSE
+Bronx,Melrose,8,41043,30400,55.9,42.5,65.6,50.5,FALSE,FALSE
+Bronx,Morrisania,7,37248,31700,53.8,39.4,59.7,48.8,FALSE,FALSE
+Bronx,Fordham Heights,7,30863,38600,52,34.6,66.5,48.4,FALSE,FALSE
+Bronx,Tremont,9,32428,37300,56.1,31.8,58.7,48.1,FALSE,FALSE
+Bronx,Belmont,7,35608,30300,54,41.7,63.1,46.8,FALSE,FALSE
+Bronx,University Heights (South)-Morris Heights,12,53624,33400,57.5,38.6,64.9,46.7,FALSE,FALSE
+Bronx,Crotona Park East,7,29480,39500,51.5,30.9,61.7,45.8,FALSE,FALSE
+Bronx,Longwood,9,40143,38400,53.8,33.6,57.8,45.8,FALSE,FALSE
+Bronx,Mount Hope,10,47120,40300,46.9,32.1,63.4,45.7,FALSE,FALSE
+Bronx,Highbridge,5,30812,48100,48.6,29.2,60.6,45.5,FALSE,FALSE
+Bronx,Mount Eden-Claremont (West),12,48394,42500,47.8,30.6,59.1,45,FALSE,FALSE
+Bronx,Soundview-Bruckner-Bronx River,15,67869,42000,38.3,33,62.3,44.9,FALSE,FALSE
+Bronx,Hunts Point,5,14219,40200,49.3,28.6,61.3,42.8,FALSE,FALSE
+Bronx,Concourse-Concourse Village,14,67780,45000,44.2,33.4,63.7,41.1,FALSE,FALSE
+Bronx,Bedford Park,11,49148,43900,38.8,28.5,65.4,40.7,FALSE,FALSE
+Bronx,University Heights (North)-Fordham,9,42305,43100,42.8,26.9,64.6,40.6,FALSE,FALSE
+Bronx,Soundview-Clason Point,8,35612,55300,39.1,22.1,55.1,37.6,FALSE,FALSE
+Bronx,Williamsbridge-Olinville,20,57663,54100,35,26.1,59.4,37.4,FALSE,FALSE
+Bronx,Norwood,8,39556,51500,38.4,27.9,58,37.3,FALSE,FALSE
+Bronx,Castle Hill-Unionport,9,35838,51200,31.4,24.3,60.9,37.2,FALSE,FALSE
+Bronx,Westchester Square,5,14680,54200,34.1,24.2,64.9,35.9,FALSE,FALSE
+Bronx,Allerton,9,33067,43500,36.4,26.7,59.1,35.6,FALSE,FALSE
+Bronx,Eastchester-Edenwald-Baychester,11,51213,73200,26.2,20.3,56.5,33.8,FALSE,FALSE
+Bronx,Kingsbridge Heights-Van Cortlandt Village,6,33261,58500,30.4,21.6,55.1,31.5,FALSE,FALSE
+Bronx,Parkchester,5,29460,58100,21.8,21.1,57.8,30.9,FALSE,FALSE
+Bronx,Kingsbridge-Marble Hill,4,13751,59800,24.2,22,63.3,29,FALSE,FALSE
+Bronx,Pelham Parkway-Van Nest,9,28955,66800,32.2,20.6,59.3,28.9,FALSE,FALSE
+Bronx,Wakefield-Woodlawn,16,49552,81400,23.9,17.5,54.3,28.4,FALSE,FALSE
+Bronx,Co-op City,7,36000,61700,15.5,11,46,25.7,FALSE,FALSE
+Bronx,Throgs Neck-Schuylerville,14,47903,81800,21,14.4,56.3,22.8,FALSE,FALSE
+Bronx,Bronx Park,1,32,45000,50,6.2,100,22.7,FALSE,TRUE
+Bronx,Pelham Gardens,10,27832,90300,19.2,14.1,55.4,22,FALSE,FALSE
+Bronx,Pelham Bay-Country Club-City Island,6,28351,79100,14.2,12.5,57.3,20.5,FALSE,FALSE
+Bronx,Morris Park,10,23701,77300,16.5,11.5,58.2,20.1,FALSE,FALSE
+Bronx,Riverdale-Spuyten Duyvil,14,47430,107000,7.6,6.5,45.6,11.4,FALSE,FALSE
+Bronx,Pelham Bay Park,1,154,161200,0,10.4,100,NA,FALSE,TRUE
+Bronx,Soundview Park,1,105,NA,NA,74.3,NA,NA,NA,TRUE
+Brooklyn,Brownsville,14,59014,37800,49.5,37.5,56.3,49.2,FALSE,FALSE
+Brooklyn,Sunset Park (Central),13,44499,64900,28.2,26.1,60.5,40.8,FALSE,FALSE
+Brooklyn,East New York (North),13,41335,61500,39.5,24.4,51.3,39.8,FALSE,FALSE
+Brooklyn,East New York-City Line,12,47234,53500,40.9,20.7,53.5,39.8,FALSE,FALSE
+Brooklyn,South Williamsburg,10,50948,46600,49.1,38.7,60.8,38.2,FALSE,FALSE
+Brooklyn,East New York-New Lots,14,51641,53200,34.3,23,58.8,37.2,FALSE,FALSE
+Brooklyn,Sunset Park (East)-Borough Park (West),10,30220,64200,34,22.7,54.7,37.1,FALSE,FALSE
+Brooklyn,East Flatbush-Remsen Village,9,38240,56300,28.9,22.2,58.5,36.5,FALSE,FALSE
+Brooklyn,Ocean Hill,10,39942,57900,30.8,24,49.8,35.3,FALSE,FALSE
+Brooklyn,Spring Creek-Starrett City,3,16410,37600,45.9,25.2,54.1,35.1,FALSE,FALSE
+Brooklyn,Cypress Hills,14,42117,66700,32.1,17,53.3,33.7,FALSE,FALSE
+Brooklyn,Borough Park,21,89673,56200,36.5,33.7,62.9,31.3,FALSE,FALSE
+Brooklyn,East Flatbush-Rugby,16,36352,68200,20.9,17.2,63.4,30.5,FALSE,FALSE
+Brooklyn,Bushwick (East),16,59859,77100,27,23.4,58.3,29.9,FALSE,FALSE
+Brooklyn,Coney Island-Sea Gate,12,54465,42600,43.9,25.3,60,29.9,FALSE,FALSE
+Brooklyn,Bedford-Stuyvesant (East),23,92769,75000,25.8,25.5,53.2,29.1,FALSE,FALSE
+Brooklyn,Canarsie,33,76746,80500,20.4,13.6,51.7,28.9,FALSE,FALSE
+Brooklyn,Sunset Park (West),16,50926,87500,22.1,18.5,49.4,28.2,FALSE,FALSE
+Brooklyn,East Flatbush-Erasmus,11,42375,72400,23.1,16.9,53.6,27.5,FALSE,FALSE
+Brooklyn,Bedford-Stuyvesant (West),21,90068,89100,24.7,26,47.6,27.4,FALSE,FALSE
+Brooklyn,East Flatbush-Farragut,14,34025,84200,16.2,13,52.5,27,FALSE,FALSE
+Brooklyn,Bensonhurst,28,94498,67900,24.4,19.1,55.4,26.6,FALSE,FALSE
+Brooklyn,Flatbush,18,65759,82700,21.2,15.4,50,26.5,FALSE,FALSE
+Brooklyn,Crown Heights (North),22,85819,79000,21.5,20.8,49.2,26.4,FALSE,FALSE
+Brooklyn,Crown Heights (South),13,53466,79400,22.2,17,47.5,26.4,FALSE,FALSE
+Brooklyn,East Williamsburg,15,50775,83000,22.8,24.1,45.1,25.8,FALSE,FALSE
+Brooklyn,Prospect Lefferts Gardens-Wingate,14,44881,75000,21.1,19,49.8,24.5,FALSE,FALSE
+Brooklyn,Flatlands,27,61589,85700,15.5,11.6,50.7,24.2,FALSE,FALSE
+Brooklyn,Dyker Heights,17,39148,78000,18.3,19.7,56.6,24,FALSE,FALSE
+Brooklyn,Gravesend (South),7,28604,55700,33.6,20.7,61.4,23.8,FALSE,FALSE
+Brooklyn,Gravesend (West),16,56517,73600,27.6,18.9,54.5,23.8,FALSE,FALSE
+Brooklyn,Bushwick (West),13,52698,93200,19.3,18.3,51.6,23.4,FALSE,FALSE
+Brooklyn,Bath Beach,11,30170,69300,22.8,17.7,59,21.3,FALSE,FALSE
+Brooklyn,Flatbush (West)-Ditmas Park-Parkville,11,39803,88600,19.6,17.9,53.8,21,FALSE,FALSE
+Brooklyn,Brighton Beach,8,28327,45000,30.8,24.9,69.8,20.1,FALSE,FALSE
+Brooklyn,Mapleton-Midwood (West),16,37519,72100,23.1,20.4,58,19.9,FALSE,FALSE
+Brooklyn,Fort Greene,10,33180,115500,19.7,16.7,41.9,19.8,FALSE,FALSE
+Brooklyn,Gravesend (East)-Homecrest,18,50032,71000,20.7,19.4,59.7,18.8,FALSE,FALSE
+Brooklyn,Kensington,10,38903,88700,21.3,14.7,51.2,17.7,FALSE,FALSE
+Brooklyn,Madison,15,38197,73800,22.7,16.7,52.9,17.3,FALSE,FALSE
+Brooklyn,Midwood,16,49291,73400,22.5,16.6,54.7,16.8,FALSE,FALSE
+Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,20,64244,72200,20,14.9,53.5,16.6,FALSE,FALSE
+Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,20,60738,135200,14.4,12,37.7,15.7,FALSE,FALSE
+Brooklyn,Williamsburg,13,66612,148900,15.6,13.1,37.2,15.2,FALSE,FALSE
+Brooklyn,Bay Ridge,28,84838,94500,13.1,12.5,46,15.1,FALSE,FALSE
+Brooklyn,Fort Hamilton,1,980,122200,0,0,65.6,14.3,FALSE,TRUE
+Brooklyn,Marine Park-Mill Basin-Bergen Beach,19,42837,109900,9,6.9,60.4,14.3,FALSE,FALSE
+Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,11,39977,166900,10.3,14.7,41,13.8,FALSE,FALSE
+Brooklyn,Clinton Hill,7,29205,122900,9.2,9.8,39.7,13.4,FALSE,FALSE
+Brooklyn,Greenpoint,13,39784,127600,8.4,9,40.9,10.9,FALSE,FALSE
+Brooklyn,Prospect Heights,6,23969,171200,7.2,6.8,36.3,9.6,FALSE,FALSE
+Brooklyn,Windsor Terrace-South Slope,8,25036,148500,5.2,7.3,42.4,9.6,FALSE,FALSE
+Brooklyn,Park Slope,16,59281,196700,3.9,4.9,31.2,7.2,FALSE,FALSE
+Brooklyn,Brooklyn Heights,6,26031,184200,3.4,4.8,36.5,6.3,FALSE,FALSE
+Brooklyn,Barren Island-Floyd Bennett Field,1,14,137500,0,0,0,NA,FALSE,TRUE
+Manhattan,Randall's Island,1,2395,NA,NA,69.8,NA,66.3,NA,TRUE
+Manhattan,Kingsbridge-Marble Hill,1,10253,40300,42.6,36.7,64.1,41.7,FALSE,FALSE
+Manhattan,East Harlem (North),12,63246,44000,35.3,31.7,56.7,38.9,FALSE,FALSE
+Manhattan,Manhattanville-West Harlem,5,21638,47700,33.3,29,56.2,35.7,FALSE,FALSE
+Manhattan,Harlem (North),15,86565,48100,30.8,30.3,55.9,34.5,FALSE,FALSE
+Manhattan,Chinatown-Two Bridges,7,38006,33400,41.3,35,54.5,33.6,FALSE,FALSE
+Manhattan,East Harlem (South),11,61875,40700,30.4,30.6,52.3,31.9,FALSE,FALSE
+Manhattan,Washington Heights (South),11,76079,57300,33.3,24.2,59.1,29.9,FALSE,FALSE
+Manhattan,Hamilton Heights-Sugar Hill,7,53598,66600,25.2,23.4,50.9,26.8,FALSE,FALSE
+Manhattan,Inwood,6,36850,68200,33.1,16.3,52.6,26.1,FALSE,FALSE
+Manhattan,Lower East Side,10,47185,60400,29.8,24.6,50.1,25.1,FALSE,FALSE
+Manhattan,Washington Heights (North),12,74030,78100,24.3,14.4,51.5,22.4,FALSE,FALSE
+Manhattan,Harlem (South),10,48446,79000,18.8,18.4,44.9,21.7,FALSE,FALSE
+Manhattan,East Village,14,69437,83800,16.3,21.9,47.9,20.3,FALSE,FALSE
+Manhattan,Morningside Heights,8,37716,75200,13.8,25,51.9,17.2,FALSE,FALSE
+Manhattan,Upper West Side-Manhattan Valley,6,50132,99500,15,16.7,48.8,15.9,FALSE,FALSE
+Manhattan,Midtown-Times Square,14,23035,154400,7.4,11.3,42,11.5,FALSE,FALSE
+Manhattan,Hell's Kitchen,10,54743,107000,10.9,12.2,46.9,11.3,FALSE,FALSE
+Manhattan,Chelsea-Hudson Yards,13,62960,126700,8.6,11.9,45.6,10.6,FALSE,FALSE
+Manhattan,SoHo-Little Italy-Hudson Square,6,21220,140400,6.5,10.7,43.8,10.5,FALSE,FALSE
+Manhattan,Midtown South-Flatiron-Union Square,8,29148,188700,5.4,12.8,43.4,10.1,FALSE,FALSE
+Manhattan,Gramercy,4,25905,153700,5.9,12.5,45.8,8.8,FALSE,FALSE
+Manhattan,Upper West Side-Lincoln Square,11,69909,161700,4.7,10.6,43.6,8.7,FALSE,FALSE
+Manhattan,Tribeca-Civic Center,5,22563,200000,4.1,7.8,41.6,8.5,TRUE,FALSE
+Manhattan,Financial District-Battery Park City,7,48198,199700,2.7,6.1,43.5,7.9,FALSE,FALSE
+Manhattan,Murray Hill-Kips Bay,9,53742,129300,5.2,10.2,47.8,7.7,FALSE,FALSE
+Manhattan,Upper East Side-Yorkville,14,78549,145900,6.9,8,41.3,7.7,FALSE,FALSE
+Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,14,77188,135700,4.1,8.8,44.4,7.5,FALSE,FALSE
+Manhattan,Upper West Side (Central),12,101153,159800,3.9,9,42.6,7.5,FALSE,FALSE
+Manhattan,Greenwich Village,7,31628,174700,2,8.5,42.1,6.9,FALSE,FALSE
+Manhattan,East Midtown-Turtle Bay,10,42046,174400,1.9,7.4,48.9,6.6,FALSE,FALSE
+Manhattan,Stuyvesant Town-Peter Cooper Village,2,22040,160000,5.4,8.3,34.8,6.5,FALSE,FALSE
+Manhattan,West Village,7,31913,177500,3,6.3,39.4,6.2,FALSE,FALSE
+Manhattan,Upper East Side-Carnegie Hill,14,56073,200000,1.2,5,42.8,5.2,TRUE,FALSE
+Manhattan,Inwood Hill Park,1,13,NA,NA,NA,NA,NA,NA,TRUE
+Queens,North Corona,10,38521,78700,30.4,17.3,57.1,38.9,FALSE,FALSE
+Queens,Corona,17,67341,67500,30.4,20.5,55.2,37.7,FALSE,FALSE
+Queens,Rockaway Beach-Arverne-Edgemere,9,42621,53700,30.9,26.3,56.8,34.8,FALSE,FALSE
+Queens,Jamaica,14,56742,61300,23.1,18.3,63.8,34.3,FALSE,FALSE
+Queens,South Jamaica,14,42675,75400,26.1,13.8,62.4,33.4,FALSE,FALSE
+Queens,Flushing-Willets Point,13,61079,55200,19.6,21.8,61.8,32.2,FALSE,FALSE
+Queens,Far Rockaway-Bayswater,11,62827,58100,33.1,21.3,57,31.6,FALSE,FALSE
+Queens,Baisley Park,19,43885,85900,18.9,12.4,56.6,30.8,FALSE,FALSE
+Queens,South Richmond Hill,9,23493,87800,21.6,12,61,30.7,FALSE,FALSE
+Queens,East Elmhurst,10,29093,82000,28.3,14.9,57.7,30.6,FALSE,FALSE
+Queens,South Ozone Park,25,80840,99500,19.4,12,58.1,28.5,FALSE,FALSE
+Queens,Springfield Gardens (North)-Rochdale Village,6,33511,71800,16.8,13.8,49.8,27.4,FALSE,FALSE
+Queens,Springfield Gardens (South)-Brookville,5,24458,115600,11.4,10.3,47.2,27.3,FALSE,FALSE
+Queens,Elmhurst,23,100015,71300,23.2,15,58.9,27.2,FALSE,FALSE
+Queens,East Flushing,13,30771,60100,19.2,16.6,67.2,27.1,FALSE,FALSE
+Queens,Queensbridge-Ravenswood-Dutch Kills,11,29051,67500,21.9,21.3,47.4,27,FALSE,FALSE
+Queens,Ozone Park (North),10,25562,82300,24.4,19,59.9,26.8,FALSE,FALSE
+Queens,St. Albans,23,54727,100500,18.1,9.5,57.4,26.1,FALSE,FALSE
+Queens,Woodhaven,13,39914,91600,18,10.7,53.7,25.8,FALSE,FALSE
+Queens,Richmond Hill,13,32785,88600,16,10.2,51.6,25.6,FALSE,FALSE
+Queens,Hollis,10,22264,84700,16.9,12.2,55.8,25.2,FALSE,FALSE
+Queens,Jackson Heights,20,93975,79200,16.8,13.2,54.8,25.2,FALSE,FALSE
+Queens,Queens Village,20,55339,99700,16.2,9.6,64.8,24.8,FALSE,FALSE
+Queens,Old Astoria-Hallets Point,6,13998,84400,20.2,19.4,49.6,24.4,FALSE,FALSE
+Queens,Ozone Park,6,23862,85700,17.4,10.3,51.6,24.4,FALSE,FALSE
+Queens,Queensboro Hill,5,20405,75700,12.5,17,68,24.4,FALSE,FALSE
+Queens,Rosedale,8,28309,119900,15.7,10.4,57.1,24.2,FALSE,FALSE
+Queens,College Point,7,30120,87900,15.9,10.9,60.1,23.9,FALSE,FALSE
+Queens,Murray Hill-Broadway Flushing,15,53912,71400,12.9,19.5,66.7,23.5,FALSE,FALSE
+Queens,Pomonok-Electchester-Hillcrest,8,34432,75100,19.5,13.6,48.7,22.7,FALSE,FALSE
+Queens,Laurelton,11,27708,116700,11.2,5.6,49,22.4,FALSE,FALSE
+Queens,Ridgewood,19,66747,86900,14.4,13.5,47.9,22.3,FALSE,FALSE
+Queens,Woodside,14,46947,75800,12.9,8.9,51.4,21.8,FALSE,FALSE
+Queens,Maspeth,18,40680,87300,12.2,12.7,55.3,21.6,FALSE,FALSE
+Queens,Cambria Heights,13,19981,110700,12.2,7.6,58.1,21.4,FALSE,FALSE
+Queens,Jamaica Hills-Briarwood,10,37121,90700,12.9,14,45,20.8,FALSE,FALSE
+Queens,Sunnyside,17,46879,78200,11.1,12.8,52.7,19.4,FALSE,FALSE
+Queens,Astoria (East)-Woodside (North),14,36805,81400,12.6,11.9,51.2,18.9,FALSE,FALSE
+Queens,Glendale,13,35585,93800,10.6,9.1,44.9,18.5,FALSE,FALSE
+Queens,Auburndale,13,34216,95000,8,10,49.1,18.4,FALSE,FALSE
+Queens,Bellerose,6,26891,103400,10.4,7.2,47.9,17.9,FALSE,FALSE
+Queens,Jamaica Estates-Holliswood,8,23270,86700,10,11.9,51.3,17.9,FALSE,FALSE
+Queens,Rego Park,8,29744,84500,17.8,11.4,56.6,17.4,FALSE,FALSE
+Queens,Kew Gardens Hills,8,35598,82200,18.4,10.9,57.7,16.3,FALSE,FALSE
+Queens,Kew Gardens,8,24548,91100,11.7,9.5,55.1,16.1,FALSE,FALSE
+Queens,Alley Pond Park,1,92,NA,NA,42.3,NA,15.9,NA,TRUE
+Queens,Middle Village,13,34057,96200,10,8.3,50.2,15.8,FALSE,FALSE
+Queens,Bayside,13,35395,108800,9.9,11.2,49,15.4,FALSE,FALSE
+Queens,Fresh Meadows-Utopia,6,20679,95400,12.7,8.7,45.7,15.4,FALSE,FALSE
+Queens,Glen Oaks-Floral Park-New Hyde Park,6,22157,110700,5.3,8.5,34.7,15.3,FALSE,FALSE
+Queens,Howard Beach-Lindenwood,4,31308,95600,14,6.9,57.3,15.3,FALSE,FALSE
+Queens,Whitestone-Beechhurst,7,29547,98100,5.9,7,56.1,15.3,FALSE,FALSE
+Queens,Oakland Gardens-Hollis Hills,5,24840,99300,7.1,7.5,58.7,14.2,FALSE,FALSE
+Queens,Astoria (North)-Ditmars-Steinway,16,48620,102300,8.9,10.4,42.8,13.9,FALSE,FALSE
+Queens,Astoria (Central),11,48044,102000,10.3,9.6,40,13.8,FALSE,FALSE
+Queens,Forest Hills,24,93621,105200,10.9,9.7,47.8,12.8,FALSE,FALSE
+Queens,Bay Terrace-Clearview,5,23195,101200,6.4,10.1,47.1,12.6,FALSE,FALSE
+Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,7,25783,112800,5.5,8,39.7,12.4,FALSE,FALSE
+Queens,Douglaston-Little Neck,6,25623,120500,7.4,5.9,49.1,11.9,FALSE,FALSE
+Queens,Long Island City-Hunters Point,9,30464,176000,2.6,7.9,35.1,9.3,FALSE,FALSE
+Queens,Highland Park-Cypress Hills Cemeteries (North),1,12,175000,0,0,NA,NA,FALSE,TRUE
+Queens,Jacob Riis Park-Fort Tilden-Breezy Point Tip,2,24,200000,0,0,0,NA,TRUE,TRUE
+Queens,Sunnyside Yards (North),1,344,182900,0,6.4,70.9,NA,FALSE,TRUE
+Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,5,18170,54800,32.6,27.2,58.6,33.4,FALSE,FALSE
+Staten Island,St. George-New Brighton,6,21009,69200,30.9,28.4,59.4,29.1,FALSE,FALSE
+Staten Island,Port Richmond,6,20577,79600,20.3,19.7,65.1,28.1,FALSE,FALSE
+Staten Island,Rosebank-Shore Acres-Park Hill,7,23027,71700,24.4,16.2,46.6,26.3,FALSE,FALSE
+Staten Island,Mariner's Harbor-Arlington-Graniteville,8,32272,90700,21.5,15.8,56.6,25.1,FALSE,FALSE
+Staten Island,West New Brighton-Silver Lake-Grymes Hill,11,35957,102800,14.4,10,51.7,16.8,FALSE,FALSE
+Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,9,35372,83900,14.8,11,62.2,16.7,FALSE,FALSE
+Staten Island,New Dorp-Midland Beach,6,29103,93700,12.6,9.1,53.1,15.2,FALSE,FALSE
+Staten Island,New Springville-Willowbrook-Bulls Head-Travis,9,42601,95700,8.4,12.8,48.5,15.1,FALSE,FALSE
+Staten Island,Oakwood-Richmondtown,5,21154,104100,12.2,9.1,60.4,14.1,FALSE,FALSE
+Staten Island,Freshkills Park (South),1,37,158300,0,0,0,13.7,FALSE,TRUE
+Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,9,33910,110000,11.8,11.4,55,13.5,FALSE,FALSE
+Staten Island,Westerleigh-Castleton Corners,8,31542,119600,7.1,7.4,60.5,13.4,FALSE,FALSE
+Staten Island,Arden Heights-Rossville,7,31824,110400,8.8,5.4,57.7,12.4,FALSE,FALSE
+Staten Island,Fort Wadsworth,1,449,72900,3.4,6.3,24.3,11.6,FALSE,TRUE
+Staten Island,Great Kills-Eltingville,11,58253,122600,5.5,7.2,55.5,10.6,FALSE,FALSE
+Staten Island,Tottenville-Charleston,4,17425,142000,11.6,7.7,57.9,10.5,FALSE,FALSE
+Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,7,42159,112700,5.3,5.2,65.7,9.5,FALSE,FALSE
+Staten Island,Miller Field,1,75,103900,0,14.7,40.7,NA,FALSE,TRUE
+Staten Island,Snug Harbor,1,40,109600,0,0,100,NA,FALSE,TRUE

@@ -1,0 +1,5 @@
+label,sqft,low,mid,high
+"La Marqueta (9,000 sq ft)",9000,0.67,1.16,1.84
+"Typical store (15,000 sq ft)",15000,1.12,1.93,3.06
+"Larger store (20,000 sq ft)",20000,1.5,2.58,4.08
+All five stores,69000,5.18,8.88,14.08

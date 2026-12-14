@@ -1,0 +1,27 @@
+cand_id,BoroName,NTAName,address,site_type,walk_food_home_m,walk_supermkt_m
+BK_1,Brooklyn,South Williamsburg,UNION AVENUE,"Private or other owner, retail space",71.7,46.9
+BK_2,Brooklyn,Borough Park,4825 13 AVENUE,"Private or other owner, retail space",63.3,41.5
+BK_3,Brooklyn,Brownsville,LIVONIA AVENUE,"City-owned, vacant land",47.1,31.3
+BK_4,Brooklyn,Brownsville,81 EAST 98 STREET,"Private or other owner, retail space",68.7,45.6
+BK_5,Brooklyn,Bensonhurst,2075 86 STREET,"Private or other owner, retail space",61.7,40.8
+BX_1,Bronx,Concourse-Concourse Village,261 EAST 167 STREET,"Private or other owner, retail space",84.9,56
+BX_2,Bronx,University Heights (South)-Morris Heights,1975 JEROME AVENUE,"Private or other owner, retail space",71.8,47.4
+BX_3,Bronx,Soundview-Bruckner-Bronx River,1221 WESTCHESTER AVENUE,"Private or other owner, retail space",50.5,33.3
+BX_4,Bronx,Mott Haven-Port Morris,536 BERGEN AVENUE,"Private or other owner, retail space",48.3,31.8
+BX_5,Bronx,Concourse-Concourse Village,GATEWAY CENTER BLVD,"City-owned, vacant land",9,5.9
+MN_1,Manhattan,East Harlem (North),205 EAST 110TH STREET,"Private or other owner, retail space",124.6,82.3
+MN_2,Manhattan,Washington Heights (South),550 WEST 170 STREET,"City-owned, vacant land",80.6,53.5
+MN_3,Manhattan,Harlem (North),24 WEST 135 STREET,"Private or other owner, retail space",106.5,70.7
+MN_4,Manhattan,Chinatown-Two Bridges,39 ELDRIDGE STREET,"Private or other owner, retail space",146.5,97.3
+QN_1,Queens,Flushing-Willets Point,41-62 BOWNE STREET,"Private or other owner, retail space",87,58
+QN_2,Queens,Corona,99-32 CORONA AVENUE,"Private or other owner, retail space",64.9,42.8
+QN_3,Queens,Far Rockaway-Bayswater,514 BEACH 20 STREET,"Private or other owner, retail space",36.7,24.3
+QN_4,Queens,South Ozone Park,113-18 LIBERTY AVENUE,"Private or other owner, retail space",41.2,27.4
+QN_5,Queens,Rockaway Beach-Arverne-Edgemere,62-02 BEACH 63 STREET,"City-owned, vacant land",18.1,12
+SI_1,Staten Island,Mariner's Harbor-Arlington-Graniteville,229 HARBOR ROAD,"Private or other owner, retail space",15.6,10.3
+SI_2,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,101 WATER STREET,"Private or other owner, retail space",19.1,12.6
+SI_3,Staten Island,St. George-New Brighton,RICHMOND TERRACE,"City-owned, vacant land",16.8,11.1
+SI_4,Staten Island,Port Richmond,251 PORT RICHMOND AVENUE,"Private or other owner, retail space",21.6,14.3
+SI_5,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,2270 CLOVE ROAD,"Private or other owner, retail space",12.8,8.6
+The Peninsula,Bronx,NA,NA,City-selected,19.2,12.7
+La Marqueta,Manhattan,NA,NA,City-selected,130.7,86.4

@@ -1,0 +1,4 @@
+hardship,tracts,residents,min_score,max_score,median_pct_snap,median_pct_poverty,median_pct_rent_burdened,median_hh_income
+Low hardship,736,2771160,0.3,39,6.9,7.2,41.1,118483
+Medium hardship,736,2677041,39.1,62.8,17.2,14,54.9,82824
+High hardship,736,3023412,62.8,99,35.9,27.6,62.5,52176

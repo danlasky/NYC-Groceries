@@ -1,0 +1,3 @@
+site_id,name,borough,sq_ft,nearest_super_ft,nearest_super_name,demand_m,supermarkets,super_sqft,supply_mid_m,leakage_mid_m,new_store_sales_m,capture_share_pct
+CITY_MN,La Marqueta,Manhattan,9000,502,CITY FRESH MARKET,86.4,4,62000,45.9,40.5,11.1,12.8
+CITY_BX,The Peninsula,Bronx,15000,1124,FOOD UNIVERSE,12.7,2,15500,11.5,1.2,11.1,87.4

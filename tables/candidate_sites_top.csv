@@ -1,0 +1,25 @@
+cand_id,BoroName,site_rank,NTAName,address,bbl,ownername,site_type,comarea,retailarea,lotarea,res_units,pop,high_need_pop,households,pct_noveh_hh,pct_snap_hh
+BX_1,Bronx,1,Concourse-Concourse Village,261 EAST 167 STREET,2024500056,"CATS 261 EAST 167TH STREET, LLC","Private or other owner, retail space",10000,10000,10000,32659,85700,85700,31333,77.7,51.8
+BX_2,Bronx,2,University Heights (South)-Morris Heights,1975 JEROME AVENUE,2028630054,1975-1983 JEROME AVE.,"Private or other owner, retail space",16200,14550,10833,32016,76480,72525,28039,76,50.3
+BX_3,Bronx,3,Soundview-Bruckner-Bronx River,1221 WESTCHESTER AVENUE,2037470001,"1221 FTELEY AVENUE, LLC","Private or other owner, retail space",23037,23037,62500,18158,50849,49691,17695,67.3,41.6
+BX_4,Bronx,4,Mott Haven-Port Morris,536 BERGEN AVENUE,2022930036,"B540 TRADING,LLC","Private or other owner, retail space",15226,15226,7700,22515,49560,49142,20022,79.8,56.5
+BX_5,Bronx,5,Concourse-Concourse Village,GATEWAY CENTER BLVD,2023570032,BTM DEVELOPMENT PARTNERS,"City-owned, vacant land",NA,NA,12477,16362,38142,26725,15534,76,34.5
+BK_1,Brooklyn,1,South Williamsburg,UNION AVENUE,3022650022,HARRISON PLAZA LLC,"Private or other owner, retail space",32636,14114,18044,19962,64029,59008,18310,66.1,42.9
+BK_2,Brooklyn,2,Borough Park,4825 13 AVENUE,3056350001,CORNER 49 LLC,"Private or other owner, retail space",18000,18000,6000,16831,57818,55551,13781,55.9,41
+BK_3,Brooklyn,3,Brownsville,LIVONIA AVENUE,3038130115,NYC HOUSING PRESERVATION AND DEVELOPMENT,"City-owned, vacant land",NA,NA,40000,18295,42757,40239,16962,73.3,47.9
+BK_4,Brooklyn,4,Brownsville,81 EAST 98 STREET,3035300001,BERMUDA REALTY NO. 4 LLC,"Private or other owner, retail space",15700,15700,7940,18840,48849,39579,18640,70.6,36.3
+BK_5,Brooklyn,5,Bensonhurst,2075 86 STREET,3063460043,ALBAS CONSTRUCTION,"Private or other owner, retail space",12400,12400,10000,16973,44740,31087,15616,49.4,29.5
+MN_1,Manhattan,1,East Harlem (North),205 EAST 110TH STREET,1016607503,2005-2009 3RD AVE QOZ LLC,"Private or other owner, retail space",38046,20000,24724,33082,72648,61551,31533,84.1,34.9
+MN_2,Manhattan,2,Washington Heights (South),550 WEST 170 STREET,1021260014,NYC DEPARTMENT OF PARKS AND RECREATION,"City-owned, vacant land",NA,NA,28527,21188,57969,48645,20787,85.9,34
+MN_3,Manhattan,3,Harlem (North),24 WEST 135 STREET,1017300052,EIGHTH LENOX TERRACE ASSOCIATES LLC,"Private or other owner, retail space",10990,10990,10991,30884,59105,37336,27290,78.6,28.1
+MN_4,Manhattan,4,Chinatown-Two Bridges,39 ELDRIDGE STREET,1003010030,39 41 ELDRIDGE ST RLTY,"Private or other owner, retail space",23027,18427,5012,35083,65979,31575,31942,82.4,31.1
+QN_1,Queens,1,Flushing-Willets Point,41-62 BOWNE STREET,4051817503,EPIC TOWER LLC,"Private or other owner, retail space",36673,28717,17634,28072,62599,41921,25963,57.9,19.9
+QN_2,Queens,2,Corona,99-32 CORONA AVENUE,4019260013,A & C CORONA REALTY LLC,"Private or other owner, retail space",11933,11933,28188,16156,56112,33775,16411,55.2,31.9
+QN_3,Queens,3,Far Rockaway-Bayswater,514 BEACH 20 STREET,4155660009,SBBK A LLC,"Private or other owner, retail space",12000,12000,31350,13174,36141,30958,12368,48.5,33.5
+QN_4,Queens,4,South Ozone Park,113-18 LIBERTY AVENUE,4095360004,113 LIBERTY REALITY LLC,"Private or other owner, retail space",22500,16125,16399,9569,34878,21060,10102,30,22.2
+QN_5,Queens,5,Rockaway Beach-Arverne-Edgemere,62-02 BEACH 63 STREET,4160100001,NYC DEPARTMENT OF PARKS AND RECREATION,"City-owned, vacant land",NA,NA,71600,7110,20262,17636,6779,46.4,40.3
+SI_1,Staten Island,1,Mariner's Harbor-Arlington-Graniteville,229 HARBOR ROAD,5012300016,ST MICHAELS RC CHURCH,"Private or other owner, retail space",29275,17725,44260,4331,14031,11943,4530,30.3,27.1
+SI_2,Staten Island,2,Tompkinsville-Stapleton-Clifton-Fox Hills,101 WATER STREET,5005210037,TAPPEN PARK ASSOCIATE,"Private or other owner, retail space",25900,25900,11465,4600,12659,10832,4108,41.6,29.7
+SI_3,Staten Island,3,St. George-New Brighton,RICHMOND TERRACE,5000020018,NYC DEPARTMENT OF SMALL BUSINESS SERVICES,"City-owned, vacant land",NA,NA,50095,4166,9716,8535,3538,41.1,31.9
+SI_4,Staten Island,4,Port Richmond,251 PORT RICHMOND AVENUE,5010360007,FP REALTY CORP,"Private or other owner, retail space",22362,10359,20664,4572,13731,6784,4167,29.7,19.2
+SI_5,Staten Island,5,Grasmere-Arrochar-South Beach-Dongan Hills,2270 CLOVE ROAD,5032090149,2270 CLOVE ROAD LLC,"Private or other owner, retail space",12114,12114,25131,3587,9805,3227,3488,18.8,13.7
